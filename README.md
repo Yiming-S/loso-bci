@@ -202,3 +202,7 @@ macro files are written to `paper/` (`table_*.tex`, `revision_results.tex`,
 `donor_sampling_results.tex`); figures live under `results/figures/`; the
 checked reader-facing PDF is written to `output/pdf/loso_evaluation.pdf`. Pre-correction outputs are retained, but isolated
 from all aggregation, under `archive/pre_v2_20260719/`.
+
+---
+
+**Author:** [Yiming Shen](https://yimings.com.cn) · ORCID [0009-0004-6282-3755](https://orcid.org/0009-0004-6282-3755) · Project page: [yimings.com.cn/research/chronological-bci-validation](https://yimings.com.cn/research/chronological-bci-validation)
