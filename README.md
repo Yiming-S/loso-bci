@@ -1,9 +1,5 @@
 # Chronology-aware cross-session evaluation for motor-imagery EEG
 
-Author-specified repository: https://github.com/Yiming-S/loso-vs-prospective-bci
-Unauthenticated public access has not been verified. The attached review
-supplement is the self-contained source-and-results distribution.
-
 This repository compares leave-one-session-out (LOSO) evaluation with
 chronological, expanding-window forward evaluation. LOSO measures whether a held-out
 session can be decoded using all other sessions from the participant; expanding-window evaluation
