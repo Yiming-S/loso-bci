@@ -55,3 +55,9 @@ results/robustness/
 # Generated distribution archives and raster previews
 output/reproducibility/*.zip
 results/figures/*.png
+
+# IEEE Access template fonts: obtain from the IEEE author kit; not redistributed here
+paper/*.pfb
+paper/*.tfm
+paper/*.map
+paper/*.fd

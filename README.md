@@ -112,7 +112,8 @@ python scripts/revision_analysis.py
 python scripts/donor_sampling_uncertainty.py
 python scripts/audit_results.py --scope submitted-classical
 python -m unittest TEST.test_reproducibility -v
-# Requires a TeX installation with latexmk and the packages used by main.tex.
+# Requires a TeX installation with latexmk and the packages used by main.tex,
+# plus the IEEE Access template font files (see "Compiling the manuscript").
 latexmk -cd -pdf -interaction=nonstopmode -halt-on-error paper/main.tex
 ```
 
@@ -198,6 +199,10 @@ macro files are written to `paper/` (`table_*.tex`, `revision_results.tex`,
 `donor_sampling_results.tex`); figures live under `results/figures/`; the
 checked reader-facing PDF is written to `output/pdf/loso_evaluation.pdf`. Pre-correction outputs are retained, but isolated
 from all aggregation, under `archive/pre_v2_20260719/`.
+
+## Compiling the manuscript
+
+The IEEE Access template font files (`*.pfb`, `*.tfm`, `*.map`, `*.fd`) are not redistributed in this repository. To compile `paper/main.tex`, download the IEEE Access LaTeX template from IEEE Author Center and copy its font files into `paper/`.
 
 ## License
 
