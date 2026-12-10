@@ -199,6 +199,12 @@ macro files are written to `paper/` (`table_*.tex`, `revision_results.tex`,
 checked reader-facing PDF is written to `output/pdf/loso_evaluation.pdf`. Pre-correction outputs are retained, but isolated
 from all aggregation, under `archive/pre_v2_20260719/`.
 
+## License
+
+The code, scripts, and result files in this repository are released under the [MIT License](LICENSE).
+
+The MIT License does not cover the `paper/` directory. It holds the manuscript source and the journal's LaTeX template, class, and font files, which remain under their own terms; the manuscript text is not licensed for reuse.
+
 ---
 
 **Maintainer:** [Yiming Shen](https://yimings.com.cn) · ORCID [0009-0004-6282-3755](https://orcid.org/0009-0004-6282-3755) · Project page: [yimings.com.cn/research/chronological-bci-validation](https://yimings.com.cn/research/chronological-bci-validation)
